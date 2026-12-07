@@ -31,6 +31,8 @@ points_list = [
     [ 53.7918, -1.5322, "Royal Armouries Museum" ],
     [53.8009, -1.5406, "Leeds Grand Theatre, Leeds, UK"],
     [53.96223, -1.082112, "York Minster, York, UK"],
+    [50.359718, -4.743157, "The Eden Project"], 
+    [52.704260, -2.050515, "Shoal Hill"]
 ]
 
 def get_points():
